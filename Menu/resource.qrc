@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/Pics for menu">
+        <file>Images/Create_File.png</file>
+        <file>Images/Door.png</file>
+        <file>Images/Open_file.png</file>
+    </qresource>
+</RCC>
